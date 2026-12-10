@@ -13,16 +13,30 @@ interface Project {
 }
 
 interface ProjectsSectionProps {
-  data: Project[];
+  professional: { title: string; area: string; description: string }[];
+  personal: Project[];
 }
 
-export function ProjectsSection({ data }: ProjectsSectionProps) {
+export function ProjectsSection({ professional, personal }: ProjectsSectionProps) {
   return (
-    <section id="projects" className="portfolio-section bg-muted" aria-labelledby="projects-heading">
+    <section id="projects" className="portfolio-section bg-muted" aria-label="Projects">
       <div className="portfolio-shell">
-        <h2 id="projects-heading" className="portfolio-heading mb-8">Selected projects</h2>
+        <h2 className="portfolio-heading mb-8">Professional projects</h2>
+        <div className="overflow-hidden rounded-xl border border-border bg-card">
+          {professional.map((project) => (
+            <article key={project.title} className="grid items-baseline gap-3 border-b border-border p-5 last:border-b-0 sm:p-7 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-8">
+              <div>
+                <p className="portfolio-label mb-2">{project.area}</p>
+                <h3 className="text-2xl font-semibold tracking-tight">{project.title}</h3>
+              </div>
+              <p className="leading-relaxed text-muted-foreground">{project.description}</p>
+            </article>
+          ))}
+        </div>
+
+        <h2 className="portfolio-heading mt-12 mb-8 sm:mt-16">Personal projects</h2>
         <div className="grid gap-6 md:grid-cols-2">
-          {data.map((project) => {
+          {personal.map((project) => {
             const demo = project.demo.trim();
 
             return (

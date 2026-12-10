@@ -19,7 +19,7 @@ function IndexPage() {
       <Navigation />
       <main>
         <HeroSection data={portfolioData.personal} />
-        <ProjectsSection data={portfolioData.projects} />
+        <ProjectsSection professional={portfolioData.professionalProjects} personal={portfolioData.projects} />
         <ExperienceSection data={portfolioData.experience} />
         <SkillsSection data={portfolioData.skills} />
         <AboutSection data={portfolioData.personal} education={portfolioData.education} />

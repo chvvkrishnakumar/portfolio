@@ -2,8 +2,8 @@
   "personal": {
     "name": "CH V V Krishna Kumar",
     "title": "Software Engineer",
-    "tagline": "I build web and mobile applications with React, React Native, and Node.js.",
-    "bio": "I’m a full-stack software engineer with 3+ years of experience. My work spans e-commerce portals, payment and subscription integrations, and real-time messaging.",
+    "tagline": "I build full-stack applications with React and Node.js, including software for connected devices and real-time operations.",
+    "bio": "I’m a full-stack software engineer with 3+ years of experience across web and mobile applications. My recent work includes remote device operation and live airport asset tracking. I’ve also built e-commerce portals, integrated payments and subscriptions, and developed real-time messaging.",
     "location": "Vijayawada, India",
     "email": "chvvkrishnakumar@gmail.com",
     "phone": "+91 9603383260",
@@ -50,7 +50,7 @@
       "position": "Software Engineer",
       "duration": "Feb 2024 - Present",
       "location": "Vijayawada, India",
-      "description": "Built an MVP from the ground up and worked with the product team to support user growth.",
+      "description": "Build full-stack products and work with the product team to take them from MVP through launch.",
       "achievements": [
         "Built full-stack applications with React and Node.js",
         "Integrated payment processing and subscription management",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "company": "Acintyo Tech Inovations Pvt Ltd",
+      "company": "Acintyo Tech Innovations Pvt Ltd",
       "position": "Frontend Developer",
       "duration": "Jun 2023 - Feb 2024",
       "location": "Hyderabad, India",
@@ -95,6 +95,23 @@
       "duration": "2021",
       "gpa": "60.77/100.00 %",
       "relevant_courses": []
+    }
+  ],
+  "professionalProjects": [
+    {
+      "title": "Remote Pharmaceutical Device Operations",
+      "area": "Current project · B2B SaaS",
+      "description": "I work on a B2B SaaS platform that lets teams monitor and operate connected pharmaceutical devices remotely in real time."
+    },
+    {
+      "title": "EagleViewHub",
+      "area": "Previous project · Airport operations",
+      "description": "I worked on an airport runway and asset management system that uses an IoT device to track assets live and support runway incursion detection and management."
+    },
+    {
+      "title": "pi-tunnel-agent",
+      "area": "Device connectivity",
+      "description": "I worked on a reverse-tunneling agent that lets our platform connect to IoT devices without exposing their IP addresses publicly."
     }
   ],
   "projects": [

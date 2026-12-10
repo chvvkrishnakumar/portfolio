@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Download, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface HeroSectionProps {
@@ -32,6 +32,13 @@ export function HeroSection({ data }: HeroSectionProps) {
           </Button>
         </div>
         <div className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <a
+            className="portfolio-link font-semibold"
+            href={`${import.meta.env.BASE_URL}CH-V-V-Krishna-Kumar-Resume.pdf`}
+            download
+          >
+            Download résumé (PDF) <Download aria-hidden="true" />
+          </a>
           <a className="portfolio-link" href={data.social.github} target="_blank" rel="noreferrer">
             GitHub <ArrowUpRight aria-hidden="true" />
           </a>
