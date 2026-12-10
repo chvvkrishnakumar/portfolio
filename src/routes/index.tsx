@@ -15,20 +15,17 @@ export const Route = createFileRoute("/")({
 
 function IndexPage() {
   return (
-    <main className="min-h-screen bg-background">
+    <>
       <Navigation />
-      <HeroSection data={portfolioData.personal} />
-      <AboutSection data={portfolioData.personal} />
-      <SkillsSection data={portfolioData.skills} />
-      <ExperienceSection data={portfolioData.experience} />
-      <ProjectsSection data={portfolioData.projects} />
-      {/* <TestimonialsSection data={portfolioData.testimonials} /> */}
-      <ContactSection
-        data={portfolioData.contact}
-        personal={portfolioData.personal}
-      />
+      <main>
+        <HeroSection data={portfolioData.personal} />
+        <ProjectsSection data={portfolioData.projects} />
+        <ExperienceSection data={portfolioData.experience} />
+        <SkillsSection data={portfolioData.skills} />
+        <AboutSection data={portfolioData.personal} education={portfolioData.education} />
+        <ContactSection data={portfolioData.contact} personal={portfolioData.personal} />
+      </main>
       <Footer data={portfolioData.personal} />
-      {/* <Chatbot /> */}
-    </main>
+    </>
   );
 }

@@ -1,84 +1,76 @@
 @import "tailwindcss";
 
-/* Prevent horizontal scroll */
-html, body {
-  overflow-x: hidden;
-  max-width: 100vw;
-}
-
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color palette to modern gray/purple theme */
-  --background: #ffffff;
-  --foreground: #1f2937;
-  --card: #f1f5f9;
-  --card-foreground: #1f2937;
+  --background: #fcfbf8;
+  --foreground: #202c34;
+  --card: #ffffff;
+  --card-foreground: #202c34;
   --popover: #ffffff;
-  --popover-foreground: #1f2937;
-  --primary: #8b5cf6;
+  --popover-foreground: #202c34;
+  --primary: #245775;
   --primary-foreground: #ffffff;
   --secondary: #6b7280;
   --secondary-foreground: #ffffff;
-  --muted: #f1f5f9;
-  --muted-foreground: #6b7280;
-  --accent: #8b5cf6;
-  --accent-foreground: #ffffff;
+  --muted: #f1f2ee;
+  --muted-foreground: #505e65;
+  --accent: #e8efef;
+  --accent-foreground: #173f56;
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
-  --border: #e5e7eb;
-  --input: #f1f5f9;
-  --ring: rgba(139, 92, 246, 0.5);
-  --chart-1: #8b5cf6;
+  --border: #d9dedc;
+  --input: #b6c1c2;
+  --ring: #447d9b;
+  --chart-1: #245775;
   --chart-2: #d97706;
   --chart-3: #dc2626;
   --chart-4: #6b7280;
   --chart-5: #f59e0b;
   --radius: 0.4rem;
-  --sidebar: #1f2937;
+  --sidebar: #202c34;
   --sidebar-foreground: #ffffff;
-  --sidebar-primary: #8b5cf6;
+  --sidebar-primary: #245775;
   --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #6b7280;
   --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #e5e7eb;
-  --sidebar-ring: rgba(139, 92, 246, 0.5);
+  --sidebar-border: #d9dedc;
+  --sidebar-ring: #447d9b;
 }
 
 .dark {
-  /* Dark mode with enhanced contrast */
-  --background: #0f172a;
-  --foreground: #f8fafc;
-  --card: #1e293b;
-  --card-foreground: #f8fafc;
-  --popover: #1e293b;
-  --popover-foreground: #f8fafc;
-  --primary: #a855f7;
-  --primary-foreground: #ffffff;
+  --background: #171e22;
+  --foreground: #eaf0f1;
+  --card: #232c31;
+  --card-foreground: #eaf0f1;
+  --popover: #232c31;
+  --popover-foreground: #eaf0f1;
+  --primary: #a0d0e7;
+  --primary-foreground: #17252e;
   --secondary: #475569;
-  --secondary-foreground: #f8fafc;
-  --muted: #334155;
-  --muted-foreground: #94a3b8;
-  --accent: #a855f7;
-  --accent-foreground: #ffffff;
+  --secondary-foreground: #eaf0f1;
+  --muted: #1d2529;
+  --muted-foreground: #b3c2c8;
+  --accent: #35474e;
+  --accent-foreground: #eaf0f1;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #334155;
-  --input: #1e293b;
-  --ring: rgba(168, 85, 247, 0.5);
-  --chart-1: #a855f7;
+  --border: #3a494f;
+  --input: #61727a;
+  --ring: #87bad5;
+  --chart-1: #a0d0e7;
   --chart-2: #f97316;
   --chart-3: #ef4444;
   --chart-4: #64748b;
   --chart-5: #eab308;
-  --sidebar: #0f172a;
-  --sidebar-foreground: #f8fafc;
-  --sidebar-primary: #a855f7;
+  --sidebar: #171e22;
+  --sidebar-foreground: #eaf0f1;
+  --sidebar-primary: #a0d0e7;
   --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #475569;
-  --sidebar-accent-foreground: #f8fafc;
-  --sidebar-border: #334155;
-  --sidebar-ring: rgba(168, 85, 247, 0.5);
+  --sidebar-accent-foreground: #eaf0f1;
+  --sidebar-border: #3a494f;
+  --sidebar-ring: #87bad5;
 }
 
 @theme inline {
@@ -119,9 +111,8 @@ html, body {
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
-  /* Added typography tokens for Work Sans and Open Sans */
-  --font-heading: "Work Sans", system-ui, sans-serif;
-  --font-body: "Open Sans", system-ui, sans-serif;
+  --font-heading: "Avenir Next", system-ui, sans-serif;
+  --font-body: system-ui, sans-serif;
 
   /* Animation definitions for Tailwind v4 */
   --animate-marquee: marquee var(--duration) linear infinite;
@@ -136,7 +127,15 @@ html, body {
     @apply bg-background text-foreground font-body;
   }
 
-  /* Typography hierarchy with new fonts */
+  :where(a, button, summary):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
   h1,
   h2,
   h3,
@@ -281,4 +280,39 @@ html, body {
 
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: var(--accent);
+}
+
+@layer components {
+  .portfolio-shell {
+    @apply mx-auto w-full max-w-[72rem] px-6 sm:px-10;
+  }
+
+  .portfolio-section {
+    @apply border-t border-border py-12 sm:py-16;
+  }
+
+  .portfolio-heading {
+    @apply text-3xl font-semibold tracking-[-0.04em] sm:text-4xl;
+  }
+
+  .portfolio-label {
+    @apply text-xs font-semibold tracking-[0.12em] text-primary uppercase;
+  }
+
+  .portfolio-link {
+    @apply inline-flex items-center gap-1.5 text-muted-foreground transition-colors hover:text-primary hover:underline;
+    text-underline-offset: 0.24em;
+  }
+
+  .portfolio-link svg {
+    @apply size-3.5;
+  }
+
+  .portfolio-tags {
+    @apply flex flex-wrap gap-1.5 text-xs text-muted-foreground;
+  }
+
+  .portfolio-tags li {
+    @apply rounded-md border border-border px-2 py-1;
+  }
 }

@@ -1,21 +1,21 @@
-
-import { Moon, Sun } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { useTheme } from "./theme-provider"
+import { Moon, Sun } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { useTheme } from "./theme-provider";
 
 export function ThemeToggle() {
-  const { toggleTheme } = useTheme()
+  const { theme, toggleTheme } = useTheme();
+  const Icon = theme === "light" ? Moon : Sun;
 
   return (
     <Button
-      variant="ghost"
+      type="button"
+      variant="outline"
       size="icon"
       onClick={toggleTheme}
-      className="relative h-10 w-10 rounded-full bg-background/80 backdrop-blur-sm border border-border/50 hover:bg-accent/10 transition-all duration-300"
+      aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}
+      className="size-10 shadow-none"
     >
-      <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-      <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-      <span className="sr-only">Toggle theme</span>
+      <Icon aria-hidden="true" />
     </Button>
-  )
+  );
 }

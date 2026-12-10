@@ -1,63 +1,24 @@
-import { Github, Linkedin, Mail, Heart } from "lucide-react";
+import { ArrowUp, ArrowUpRight } from "lucide-react";
 
 interface FooterProps {
   data: {
     name: string;
-    social: {
-      github: string;
-      linkedin: string;
-    };
-    email: string;
+    social: { github: string; linkedin: string };
   };
 }
 
 export function Footer({ data }: FooterProps) {
   return (
-    <footer className="bg-card border-t border-border py-12">
-      <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row items-center justify-between">
-          <div className="mb-4 md:mb-0">
-            <div className="text-xl font-bold text-primary mb-2">
-              {"<Krishna />"}
-            </div>
-            <p className="text-muted-foreground">
-              © 2026 {data.name}. All rights reserved.
-            </p>
-          </div>
-
-          <div className="flex items-center space-x-6">
-            <a
-              href="https://github.com/sponsors/chvvkrishnakumar"
-              className="inline-flex items-center gap-2 rounded-full border border-pink-500/40 px-4 py-1.5 text-sm font-medium text-pink-500 hover:bg-pink-500/10 transition-colors"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Heart className="h-4 w-4 fill-current" />
-              Sponsor
-            </a>
-            <a
-              href={data.social.github}
-              className="text-muted-foreground hover:text-primary transition-colors"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Github className="h-5 w-5" />
-            </a>
-            <a
-              href={data.social.linkedin}
-              className="text-muted-foreground hover:text-primary transition-colors"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Linkedin className="h-5 w-5" />
-            </a>
-            <a
-              href={`mailto:${data.email}`}
-              className="text-muted-foreground hover:text-primary transition-colors"
-            >
-              <Mail className="h-5 w-5" />
-            </a>
-          </div>
+    <footer className="border-t border-border">
+      <div className="portfolio-shell flex flex-wrap items-center justify-between gap-x-8 gap-y-4 py-6 text-sm">
+        <p className="text-muted-foreground">© {new Date().getFullYear()} {data.name}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-3">
+          <a className="portfolio-link" href={data.social.github} target="_blank" rel="noreferrer">GitHub</a>
+          <a className="portfolio-link" href={data.social.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+          <a className="portfolio-link" href="https://github.com/sponsors/chvvkrishnakumar" target="_blank" rel="noreferrer">
+            Sponsor <ArrowUpRight aria-hidden="true" />
+          </a>
+          <a className="portfolio-link" href="#top">Back to top <ArrowUp aria-hidden="true" /></a>
         </div>
       </div>
     </footer>

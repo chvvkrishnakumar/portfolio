@@ -1,9 +1,9 @@
 {
   "personal": {
-    "name": "CH V V KRISHNA KUMAR",
+    "name": "CH V V Krishna Kumar",
     "title": "Software Engineer",
-    "tagline": "Building digital experiences that matter",
-    "bio": "Passionate full-stack developer with 3+ years of experience creating scalable web applications. I love turning complex problems into simple, beautiful solutions.",
+    "tagline": "I build web and mobile applications with React, React Native, and Node.js.",
+    "bio": "I’m a full-stack software engineer with 3+ years of experience. My work spans e-commerce portals, payment and subscription integrations, and real-time messaging.",
     "location": "Vijayawada, India",
     "email": "chvvkrishnakumar@gmail.com",
     "phone": "+91 9603383260",
@@ -27,7 +27,7 @@
       { "name": "Bun", "level": 80, "category": "Backend" },
       { "name": "Express.js", "level": 80, "category": "Backend" },
       { "name": "Fastify", "level": 85, "category": "Backend" },
-      { "name": "Taiwind CSS", "level": 85, "category": "Frontend" },
+      { "name": "Tailwind CSS", "level": 85, "category": "Frontend" },
       { "name": "HTML5", "level": 95, "category": "Frontend" },
       { "name": "CSS3", "level": 90, "category": "Frontend" },
       { "name": "PostgreSQL", "level": 82, "category": "Database" },
@@ -46,33 +46,20 @@
   },
   "experience": [
     {
-      "company": "Acintyo Tech Inovations Pvt Ltd",
-      "position": "Frontend Developer",
-      "duration": "Jun 2023 - Feb 2024",
-      "location": "Hyderabad, India",
-      "description": "Developed and maintained web applications using React. Collaborated with cross-functional teams to deliver high-quality products on time.",
-      "achievements": [
-        "Implemented responsive design techniques, enhancing mobile user experience",
-        "Implemented Ecommerce B2B and B2C portals using React",
-        "Seamless API integration with backend services"
-      ],
-      "technologies": ["React", "JavaScript", "CSS3", "HTML5", "Git"]
-    },
-    {
       "company": "Buildbot Technologies Pvt Ltd",
       "position": "Software Engineer",
       "duration": "Feb 2024 - Present",
       "location": "Vijayawada, India",
-      "description": "Built MVP from scratch and scaled to support rapid user growth. Worked closely with product team to deliver features quickly.",
+      "description": "Built an MVP from the ground up and worked with the product team to support user growth.",
       "achievements": [
-        "Built Multiple Full Stack Applications from scratch using React.js and Node.js",
+        "Built full-stack applications with React and Node.js",
         "Integrated payment processing and subscription management",
-        "Built real-time chat system with WebSocket technology",
-        "Applied Oops concept to improve code maintainability and scalability"
+        "Built real-time chat using WebSockets",
+        "Applied object-oriented design to improve code maintainability"
       ],
       "technologies": [
-        "React.js",
-        "ReactNative",
+        "React",
+        "React Native",
         "Express.js",
         "Fastify",
         "PostgreSQL",
@@ -80,12 +67,25 @@
         "TypeORM",
         "TypeScript",
         "Tailwind CSS",
-        "Tanstack Query(React Query)",
-        "Socket.io",
+        "TanStack Query",
+        "Socket.IO",
         "Git",
         "Node.js",
         "Bun"
       ]
+    },
+    {
+      "company": "Acintyo Tech Inovations Pvt Ltd",
+      "position": "Frontend Developer",
+      "duration": "Jun 2023 - Feb 2024",
+      "location": "Hyderabad, India",
+      "description": "Developed and maintained React applications with cross-functional teams.",
+      "achievements": [
+        "Improved the mobile experience with responsive layouts",
+        "Built B2B and B2C e-commerce portals with React",
+        "Integrated frontend applications with backend APIs"
+      ],
+      "technologies": ["React", "JavaScript", "CSS3", "HTML5", "Git"]
     }
   ],
   "education": [
@@ -100,7 +100,7 @@
   "projects": [
     {
       "title": "MQTT Studio",
-      "description": "A local-first desktop MQTT client for real-time broker connections, featuring a live topic explorer, message history, and publishing. Everything is stored locally in SQLite — nothing is ever exposed to the internet.",
+      "description": "A local-first desktop MQTT client for exploring live topics, reviewing message history, and publishing messages. Connection settings and history are stored locally in SQLite.",
       "image": "/portfolio/mqtt-studio.png",
       "technologies": [
         "React",
@@ -160,10 +160,11 @@
       ],
       "github": "https://github.com/chvvkrishnakumar/react-native-metrify.git",
       "demo": "https://www.npmjs.com/package/react-native-metrify?activeTab=readme",
-      "status": "Released on NPM"
+      "demoLabel": "View npm package",
+      "status": "Published on npm"
     },
     {
-      "title": "Machine Maintainance Management System",
+      "title": "Machine Maintenance Management System",
       "description": "A web and mobile application to manage and track maintenance activities for industrial machines, ensuring optimal performance and reduced downtime.",
       "image": "/portfolio/maintanance-tracker.png",
       "technologies": [
@@ -183,8 +184,8 @@
         "Reporting and Analytics Dashboard"
       ],
       "github": "https://github.com/chvvkrishnakumar/mikrotek.github.io",
-      "demo": " https://chvvkrishnakumar.github.io/mikrotek.github.io/",
-      "status": "Semi-Completed"
+      "demo": "https://chvvkrishnakumar.github.io/mikrotek.github.io/",
+      "status": "In development"
     }
   ],
   "testimonials": [],

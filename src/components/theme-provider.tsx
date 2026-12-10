@@ -13,14 +13,13 @@ type ThemeProviderContextType = {
 const ThemeProviderContext = createContext<ThemeProviderContextType | undefined>(undefined)
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>("dark") // Default to dark theme
+  const [theme, setTheme] = useState<Theme>("light")
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
     setMounted(true)
-    // Check for saved theme preference or default to dark
-    const savedTheme = localStorage.getItem("theme") as Theme
-    if (savedTheme) {
+    const savedTheme = localStorage.getItem("theme")
+    if (savedTheme === "light" || savedTheme === "dark") {
       setTheme(savedTheme)
     }
   }, [])
