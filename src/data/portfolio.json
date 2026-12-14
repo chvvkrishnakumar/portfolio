@@ -24,6 +24,7 @@
       { "name": "GitHub", "level": 88, "category": "Version Control" },
       { "name": "Debugging", "level": 90, "category": "Frontend" },
       { "name": "Node.js", "level": 85, "category": "Backend" },
+      { "name": "Python (Django)", "category": "Backend" },
       { "name": "Bun", "level": 80, "category": "Backend" },
       { "name": "Express.js", "level": 80, "category": "Backend" },
       { "name": "Fastify", "level": 85, "category": "Backend" },
